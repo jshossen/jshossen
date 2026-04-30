@@ -5,7 +5,7 @@
 
 ## I'm a Husband, Developer, and Self Managed!!
 
-- 🔭 I just launched my first Company: [AssistCafe](https://assistcafe.com/)!
+- 🔭 I just launched my first Plugin: [FlyDB](https://wordpress.org/plugins/flydb/)!
 - 🌱 I’m currently learning everything 🤣
 
 ### Connect with me:
