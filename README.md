@@ -1,48 +1,48 @@
 <a href="https://jshossen.com">
-  <img src="./assets/hero.svg" width="100%" alt="Jakir Hossen — I engineer the tools that build the web. SVP of Engineering at Ollyo, leading Kirki and Droip. Dhaka, Bangladesh." />
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero.svg" width="100%" alt="Jakir Hossen — I engineer the tools that build the web. SVP of Engineering at Ollyo, leading Kirki and Droip. Dhaka, Bangladesh." /></picture>
 </a>
 
 <p align="center">
-  <a href="https://jshossen.com"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio: jshossen.com" /></a>
-  <a href="https://www.linkedin.com/in/jshossen"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/SparkleSajib"><img src="./assets/btn-x.svg" height="40" alt="X / Twitter" /></a>
-  <a href="https://stackoverflow.com/users/2595039/jakir-hossen"><img src="./assets/btn-stackoverflow.svg" height="40" alt="Stack Overflow" /></a>
-  <a href="https://www.npmjs.com/~jshossen"><img src="./assets/btn-npm.svg" height="40" alt="npm" /></a>
-  <a href="https://jshossen.com/#contact"><img src="./assets/btn-contact.svg" height="40" alt="Contact" /></a>
+  <a href="https://jshossen.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio: jshossen.com" /></picture></a>
+  <a href="https://www.linkedin.com/in/jshossen"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></picture></a>
+  <a href="https://twitter.com/SparkleSajib"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg" /><img src="./assets/btn-x.svg" height="40" alt="X / Twitter" /></picture></a>
+  <a href="https://stackoverflow.com/users/2595039/jakir-hossen"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-stackoverflow-light.svg" /><img src="./assets/btn-stackoverflow.svg" height="40" alt="Stack Overflow" /></picture></a>
+  <a href="https://www.npmjs.com/~jshossen"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-npm-light.svg" /><img src="./assets/btn-npm.svg" height="40" alt="npm" /></picture></a>
+  <a href="https://jshossen.com/#contact"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-contact-light.svg" /><img src="./assets/btn-contact.svg" height="40" alt="Contact" /></picture></a>
 </p>
 
 <br />
 
-<img src="./assets/h-about.svg" width="100%" alt="01 — about" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-about-light.svg" /><img src="./assets/h-about.svg" width="100%" alt="01 — about" /></picture>
 
-<img src="./assets/about.svg" width="100%" alt="About: SVP of Engineering at Ollyo, leading Kirki and Droip. Builds fast, secure web platforms that scale. MSc CSE, United International University. Breaks big problems into smaller ones. Open to ambitious collaborations." />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" /><img src="./assets/about.svg" width="100%" alt="About: SVP of Engineering at Ollyo, leading Kirki and Droip. Builds fast, secure web platforms that scale. MSc CSE, United International University. Breaks big problems into smaller ones. Open to ambitious collaborations." /></picture>
 
 <br /><br />
 
-<img src="./assets/h-work.svg" width="100%" alt="02 — things I build" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-work-light.svg" /><img src="./assets/h-work.svg" width="100%" alt="02 — things I build" /></picture>
 
 <p align="center">
-  <a href="https://kirki.com/"><img src="./assets/project-kirki.svg" width="49%" alt="Kirki — the first freeform visual builder for WordPress" /></a>
-  <a href="https://droip.com/"><img src="./assets/project-droip.svg" width="49%" alt="Droip — no-code website builder for WordPress" /></a>
+  <a href="https://kirki.com/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-kirki-light.svg" /><img src="./assets/project-kirki.svg" width="49%" alt="Kirki — the first freeform visual builder for WordPress" /></picture></a>
+  <a href="https://droip.com/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-droip-light.svg" /><img src="./assets/project-droip.svg" width="49%" alt="Droip — no-code website builder for WordPress" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://wordpress.org/plugins/flydb/"><img src="./assets/project-flydb.svg" width="49%" alt="FlyDB — database explorer inside WordPress" /></a>
-  <a href="https://www.figma.com/community/plugin/1352935049169090527/figma-to-kirki-wordpress"><img src="./assets/project-figma.svg" width="49%" alt="Figma to Kirki — Figma plugin that moves designs into Kirki" /></a>
+  <a href="https://wordpress.org/plugins/flydb/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-flydb-light.svg" /><img src="./assets/project-flydb.svg" width="49%" alt="FlyDB — database explorer inside WordPress" /></picture></a>
+  <a href="https://www.figma.com/community/plugin/1352935049169090527/figma-to-kirki-wordpress"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-figma-light.svg" /><img src="./assets/project-figma.svg" width="49%" alt="Figma to Kirki — Figma plugin that moves designs into Kirki" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://www.npmjs.com/~jshossen"><img src="./assets/project-npm.svg" width="49%" alt="npm utilities — undo/redo, useDrag, react-tooltip" /></a>
-  <a href="https://jshossen.com/#contact"><img src="./assets/project-cta.svg" width="49%" alt="Let's build something big — say hello" /></a>
+  <a href="https://www.npmjs.com/~jshossen"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-npm-light.svg" /><img src="./assets/project-npm.svg" width="49%" alt="npm utilities — undo/redo, useDrag, react-tooltip" /></picture></a>
+  <a href="https://jshossen.com/#contact"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-cta-light.svg" /><img src="./assets/project-cta.svg" width="49%" alt="Let's build something big — say hello" /></picture></a>
 </p>
 
 <br />
 
-<img src="./assets/h-stack.svg" width="100%" alt="03 — stack" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-stack-light.svg" /><img src="./assets/h-stack.svg" width="100%" alt="03 — stack" /></picture>
 
-<img src="./assets/stack.svg" width="100%" alt="Stack — PHP, JavaScript, TypeScript, Python, MySQL, React, Vue, Laravel, WordPress, AWS, Nginx, Apache, Webpack, GitHub Actions, Git, Linux, Figma API, MCP" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" /><img src="./assets/stack.svg" width="100%" alt="Stack — PHP, JavaScript, TypeScript, Python, MySQL, React, Vue, Laravel, WordPress, AWS, Nginx, Apache, Webpack, GitHub Actions, Git, Linux, Figma API, MCP" /></picture>
 
 <br /><br />
 
-<img src="./assets/h-activity.svg" width="100%" alt="04 — activity" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-activity-light.svg" /><img src="./assets/h-activity.svg" width="100%" alt="04 — activity" /></picture>
 
 <p align="center">
   <picture>
@@ -54,7 +54,7 @@
 
 <br />
 
-<img src="./assets/h-playground.svg" width="100%" alt="05 — open-source playground" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-playground-light.svg" /><img src="./assets/h-playground.svg" width="100%" alt="05 — open-source playground" /></picture>
 
 | repo | what it does |
 | :--- | :--- |
@@ -67,5 +67,5 @@
 <br />
 
 <a href="https://jshossen.com">
-  <img src="./assets/footer.svg" width="100%" alt="Big problems, solved by breaking them down. jshossen.com" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer.svg" width="100%" alt="Big problems, solved by breaking them down. jshossen.com" /></picture>
 </a>
